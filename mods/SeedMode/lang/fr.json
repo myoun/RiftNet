@@ -1,0 +1,18 @@
+{
+  "description": "Démarrez une partie normale avec une graine à partager.",
+  "mode": "Partie normale avec graine",
+  "prompt": "Saisir une graine",
+  "empty": "Laisser vide pour une graine aléatoire.",
+  "start": "Démarrer",
+  "back": "Retour",
+  "seed": "Graine : {code}",
+  "copy": "Copier la graine (C)",
+  "copied": "Graine copiée (C)",
+  "copy_error": "Presse-papiers indisponible (C)",
+  "settings": "Réglages du mode graine",
+  "achievements": "Succès avec graine : {status}",
+  "show_seed": "Afficher la graine en jeu : {status}",
+  "on": "Oui",
+  "off": "Non",
+  "settings_error": "Impossible d’enregistrer les réglages."
+}

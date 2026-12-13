@@ -1,0 +1,18 @@
+{
+  "description": "使用可分享的种子开始普通游戏。",
+  "mode": "普通游戏（使用种子）",
+  "prompt": "输入种子",
+  "empty": "留空将随机生成种子。",
+  "start": "开始",
+  "back": "返回",
+  "seed": "种子：{code}",
+  "copy": "复制种子 (C)",
+  "copied": "已复制种子 (C)",
+  "copy_error": "无法使用剪贴板 (C)",
+  "settings": "种子模式设置",
+  "achievements": "种子游戏成就：{status}",
+  "show_seed": "在界面显示种子：{status}",
+  "on": "开启",
+  "off": "关闭",
+  "settings_error": "无法保存设置。"
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Empieza una partida normal con una semilla que puedes compartir.",
+  "mode": "Partida normal con semilla",
+  "prompt": "Introduce una semilla",
+  "empty": "Deja el campo vacío para una semilla aleatoria.",
+  "start": "Empezar",
+  "back": "Volver",
+  "seed": "Semilla: {code}",
+  "copy": "Copiar semilla (C)",
+  "copied": "Semilla copiada (C)",
+  "copy_error": "Portapapeles no disponible (C)",
+  "settings": "Ajustes del modo semilla",
+  "achievements": "Logros con semilla: {status}",
+  "show_seed": "Mostrar semilla en pantalla: {status}",
+  "on": "Sí",
+  "off": "No",
+  "settings_error": "No se pudieron guardar los ajustes."
+}

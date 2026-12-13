@@ -1,0 +1,42 @@
+# The standard full-run recipe: the fi-s11b settings without boss practice, plus the step 14 options.
+# Run-specific values (--out-dir, --steps, --lr, --init) stay on the command line, and so does --exam-practice.
+# Precedence: command-line flags > this file > the --init checkpoint's stored config > built-in defaults.
+# Any other Config field (see src/riftnet/config.py) can be set here too, e.g. rollout or curriculum_span.
+
+# Game scope and observations
+full_run = true          # play to death or victory (until_realm = None)
+max_steps = 200          # decisions allowed per realm
+seed_mode = true         # use Seed Mode worlds and RNG
+full_info = true
+monster_info = true
+portal_info = true
+auto_preview = true
+rift_choice = true
+rift_reroll = true
+build_choice = true
+shop_anytime = true
+shrines = true
+craft_choice = true
+
+# Shop prior and long-horizon credit
+prior_build = "summoner"
+prior_mix = 0.5
+prior_weight = 0.0       # disable the summoner shop prior while keeping fi-s14 checkpoint layout
+shop_gamma = 0.999
+shop_lambda = 0.99
+
+# Episode mix
+start_spell = "random"
+start_alpha = 1.0
+forced_prob = 0.3
+forced_max = 3
+bonus_practice = 0.3
+
+# Step 14
+curriculum = 0.5
+spell_bans = true
+pickup_reward = 0.1
+
+# Step 15
+desc_tags = true
+id_dropout = 0.15

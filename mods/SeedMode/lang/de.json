@@ -1,0 +1,18 @@
+{
+  "description": "Starte ein normales Spiel mit einem teilbaren Startcode.",
+  "mode": "Normales Spiel mit Startcode",
+  "prompt": "Startcode eingeben",
+  "empty": "Leer lassen für einen zufälligen Code.",
+  "start": "Starten",
+  "back": "Zurück",
+  "seed": "Startcode: {code}",
+  "copy": "Code kopieren (C)",
+  "copied": "Code kopiert (C)",
+  "copy_error": "Zwischenablage nicht verfügbar (C)",
+  "settings": "Startcode-Einstellungen",
+  "achievements": "Erfolge mit Startcode: {status}",
+  "show_seed": "Startcode im HUD: {status}",
+  "on": "An",
+  "off": "Aus",
+  "settings_error": "Einstellungen konnten nicht gespeichert werden."
+}

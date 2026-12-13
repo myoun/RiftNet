@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riftnet"
+version = "0.1.0"
+description = "Rift Wizard 3 engine adapter, replay tools, and Gymnasium environment"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["dill==0.4.0", "numpy==2.2.6", "tcod==18.1.0", "gymnasium==1.1.1"]
+
+[project.optional-dependencies]
+gui = ["pygame==2.6.1", "cloudpickle>=3.0"]
+# Install from the CUDA index: uv pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+train = ["torch==2.11.0"]
+
+[project.scripts]
+riftnet = "riftnet.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src", "mods"]
+namespaces = false
+
+[tool.setuptools.package-data]
+SeedMode = ["description.txt", "README.md", "lang/*.json"]

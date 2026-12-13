@@ -1,0 +1,52 @@
+# Python / venv / packaging
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+.coverage
+/htmlcov/
+/build/
+/dist/
+
+# RiftNet runtime, training outputs, local game data
+/artifacts/
+/checkpoints/
+/game/
+/play/
+/rl_data/
+/saves/
+/workspace/
+/advisor-test-*/
+/riftnet-*/
+/tmp*/
+
+# Only track our bundled SeedMode mod (never third-party mods)
+/mods/*
+!/mods/SeedMode/
+
+# Model weights, snapshots, logs, temp/save binaries anywhere in repo
+*.pt
+*.pth
+*.dill
+*.pkl
+*.npy
+*.npz
+*.log
+*.jsonl
+*.tmp
+*.bak
+*.dat
+
+# Local secrets, editors, OS metadata
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

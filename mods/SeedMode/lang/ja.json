@@ -1,0 +1,18 @@
+{
+  "description": "共有できるシードで通常ゲームを開始します。",
+  "mode": "通常ゲーム（シード指定）",
+  "prompt": "シードを入力",
+  "empty": "空欄ならランダムに生成します。",
+  "start": "開始",
+  "back": "戻る",
+  "seed": "シード：{code}",
+  "copy": "シードをコピー (C)",
+  "copied": "コピーしました (C)",
+  "copy_error": "クリップボードを使えません (C)",
+  "settings": "シードモード設定",
+  "achievements": "シードプレイの実績：{status}",
+  "show_seed": "画面にシード表示：{status}",
+  "on": "オン",
+  "off": "オフ",
+  "settings_error": "設定を保存できませんでした。"
+}

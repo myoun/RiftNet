@@ -1,0 +1,18 @@
+{
+  "description": "Start a normal run with a shareable seed.",
+  "mode": "Normal game (start with seed)",
+  "prompt": "Enter a seed",
+  "empty": "Leave blank for a random seed.",
+  "start": "Start",
+  "back": "Back",
+  "seed": "Seed: {code}",
+  "copy": "Copy seed (C)",
+  "copied": "Seed copied (C)",
+  "copy_error": "Clipboard unavailable (C)",
+  "settings": "Seed Mode settings",
+  "achievements": "Seeded achievements: {status}",
+  "show_seed": "Show seed in HUD: {status}",
+  "on": "On",
+  "off": "Off",
+  "settings_error": "Could not save settings."
+}

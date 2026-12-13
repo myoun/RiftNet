@@ -1,0 +1,18 @@
+{
+  "description": "공유할 수 있는 시드로 일반 게임을 시작합니다.",
+  "mode": "일반 게임 (시드로 시작)",
+  "prompt": "시드 입력",
+  "empty": "비워 두면 무작위 시드를 사용합니다.",
+  "start": "시작",
+  "back": "뒤로",
+  "seed": "시드: {code}",
+  "copy": "시드 복사 (C)",
+  "copied": "시드 복사 완료 (C)",
+  "copy_error": "클립보드를 사용할 수 없습니다 (C)",
+  "settings": "시드 모드 설정",
+  "achievements": "시드 도전 과제: {status}",
+  "show_seed": "화면에 시드 표시: {status}",
+  "on": "켜기",
+  "off": "끄기",
+  "settings_error": "설정을 저장할 수 없습니다."
+}

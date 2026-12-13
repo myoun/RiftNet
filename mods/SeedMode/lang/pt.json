@@ -1,0 +1,18 @@
+{
+  "description": "Comece uma partida normal com uma semente que você pode compartilhar.",
+  "mode": "Partida normal com semente",
+  "prompt": "Digite uma semente",
+  "empty": "Deixe em branco para gerar uma semente aleatória.",
+  "start": "Iniciar",
+  "back": "Voltar",
+  "seed": "Semente: {code}",
+  "copy": "Copiar semente (C)",
+  "copied": "Semente copiada (C)",
+  "copy_error": "Área de transferência indisponível (C)",
+  "settings": "Configurações do modo semente",
+  "achievements": "Conquistas com semente: {status}",
+  "show_seed": "Mostrar semente na tela: {status}",
+  "on": "Sim",
+  "off": "Não",
+  "settings_error": "Não foi possível salvar as configurações."
+}
